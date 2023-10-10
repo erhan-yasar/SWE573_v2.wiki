@@ -6,7 +6,7 @@ Welcome to the Board Games Wiki! This page provides brief explanations of popula
 - [Introduction](#introduction)
 - [Top 10 Board Games](#top-10-board-games)
 - [Board Game Explanations](#board-game-explanations)
-  - [Game 1: Brass: Birmingham](#game-1-title)
+  - [Game 1: Brass: Birmingham](#Brass: Birmingham)
   - [Game 2: Title](#game-2-title)
   - [Game 3: Title](#game-3-title)
   - [Game 4: Title](#game-4-title)
@@ -23,12 +23,11 @@ Board games have been enjoyed by people of all ages for centuries. They are a fa
 
 ## Top 10 Board Games
 
-1. **Game 1: Title**
-   - Description: Brief description of the game.
-   - Mechanics: List of game mechanics (e.g., deck-building, worker placement).
+1. **Game 1: Brass: Birmingham**
+   - Description: Build networks, grow industries, and navigate the world of the Industrial Revolution
    - Player Count: Recommended number of players.
    - Playing Time: Approximate duration of a game session.
-   - [Link to More Info](#game-1-title)
+   - [Link to More Info](#[Brass: Birmingham](https://boardgamegeek.com/boardgame/224517/brass-birmingham))
 
 2. **Game 2: Title**
    - Description: Brief description of the game.
