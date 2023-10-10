@@ -23,12 +23,13 @@ Board games have been enjoyed by people of all ages for centuries. They are a fa
 
 
 
-2. **Game 2: Title**
-   - Description: Brief description of the game.
-   - Mechanics: List of game mechanics.
-   - Player Count: Recommended number of players.
-   - Playing Time: Approximate duration of a game session.
-   - [Link to More Info](#game-2-title)
+2. **Game 2: Pandemic Legacy:Season 1**
+   - Description: Mutating diseases are spreading around the world - can your team save humanity?
+   - Player Count: 2-4 Players
+   - Playing Time: 60 Min
+   - BoardGameGeek Page: [Pandemic Legacy:Season 1](https://boardgamegeek.com/boardgame/161936/pandemic-legacy-season-1)
+   - Explanation:Pandemic Legacy is a co-operative campaign game, with an overarching story-arc played through 12-24 sessions, depending on how well your group does at the game. At the beginning, the game starts very similar to basic [Pandemic](https://boardgamegeek.com/boardgame/30549/pandemic), in which your team of disease-fighting specialists races against the clock to travel around the world, treating disease hotspots while researching cures for each of four plagues before they get out of hand.
+
 
 3. **Game 3: Title**
    - Description: Brief description of the game.
