@@ -1,12 +1,12 @@
 # Board Games
 
-Welcome to the Board Games Wiki! This page provides brief explanations of popular board games and lists the top 10 games on BoardGameGeek.
+Welcome to the Board Games Wiki! This page provides brief explanations of popular board games and lists the top 10 games on BoardGameGeek in October 2023.
 
 ## Table of Contents
 - [Introduction](#introduction)
 - [Top 10 Board Games](#top-10-board-games)
 - [Board Game Explanations](#board-game-explanations)
-  - [Game 1: Title](#game-1-title)
+  - [Game 1: Brass: Birmingham](#game-1-title)
   - [Game 2: Title](#game-2-title)
   - [Game 3: Title](#game-3-title)
   - [Game 4: Title](#game-4-title)
