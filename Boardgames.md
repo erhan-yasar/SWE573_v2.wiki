@@ -1,6 +1,6 @@
 # Board Games
 
-Welcome to the Board Games Wiki! This page provides brief explanations of popular board games and lists the top 5 games on BoardGameGeek in October 2023.
+Welcome to the Board Games Wiki! This page provides brief explanations of popular board games and lists the top 5 games on BoardGameGeek in October 2023. Click [All Boardgames](https://boardgamegeek.com/browse/boardgame) to see full list of boardgames by rank.
 
 ## Table of Contents
 - [Introduction](#introduction)
