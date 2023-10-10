@@ -16,7 +16,7 @@ Board games have been enjoyed by people of all ages for centuries. They are a fa
    - Description: Build networks, grow industries, and navigate the world of the Industrial Revolution
    - Player Count:2-4 players
    - Playing Time: 60-120 Min
-   - BoardGameGeek Page:[Brass: Birmingham](https://boardgamegeek.com/boardgame/224517/brass-birmingham)
+   - BoardGameGeek Page: [Brass: Birmingham](https://boardgamegeek.com/boardgame/224517/brass-birmingham)
 
 
 
