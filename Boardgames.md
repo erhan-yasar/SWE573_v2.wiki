@@ -8,7 +8,7 @@ Welcome to the Board Games Wiki! This page provides brief explanations of popula
 
 ## Introduction
 
-Board games have been enjoyed by people of all ages for centuries. They are a fantastic way to socialize, challenge your intellect, and have a great time with friends and family. Here, we present a list of the top 10 board games according to BoardGameGeek, along with brief explanations of each game.
+Board games have been enjoyed by people of all ages for centuries. They are a fantastic way to socialize, challenge your intellect, and have a great time with friends and family. Here, I present a list of the top 10 board games according to BoardGameGeek.
 
 ## Top 10 Board Games
 
@@ -16,7 +16,7 @@ Board games have been enjoyed by people of all ages for centuries. They are a fa
    - Description: Build networks, grow industries, and navigate the world of the Industrial Revolution
    - Player Count:2-4 players
    - Playing Time: 60-120 Min
-   - BoardGameGeek Page: [Brass: Birmingham]https://boardgamegeek.com/boardgame/224517/brass-birmingham
+   - BoardGameGeek Page: [Brass: Birmingham] https://boardgamegeek.com/boardgame/224517/brass-birmingham
 
 2. **Game 2: Title**
    - Description: Brief description of the game.
