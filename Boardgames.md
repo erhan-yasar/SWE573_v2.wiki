@@ -20,15 +20,12 @@ Board games have been enjoyed by people of all ages for centuries. They are a fa
    - BoardGameGeek Page: [Brass: Birmingham](https://boardgamegeek.com/boardgame/224517/brass-birmingham)
    - Explanation: Brass: Birmingham is an economic strategy game sequel to Martin Wallace' 2007 masterpiece, Brass. Brass: Birmingham tells the story of competing entrepreneurs in Birmingham during the industrial revolution, between the years of 1770-1870.
 
-
-
-
 2. **Game 2: Pandemic Legacy:Season 1**
    - Description: Mutating diseases are spreading around the world - can your team save humanity?
    - Player Count: 2-4 Players
    - Playing Time: 60 Min
    - BoardGameGeek Page: [Pandemic Legacy:Season 1](https://boardgamegeek.com/boardgame/161936/pandemic-legacy-season-1)
-   - Explanation:Pandemic Legacy is a co-operative campaign game, with an overarching story-arc played through 12-24 sessions, depending on how well your group does at the game. At the beginning, the game starts very similar to basic [Pandemic](https://boardgamegeek.com/boardgame/30549/pandemic), in which your team of disease-fighting specialists races against the clock to travel around the world, treating disease hotspots while researching cures for each of four plagues before they get out of hand.
+   - Explanation: Pandemic Legacy is a co-operative campaign game, with an overarching story-arc played through 12-24 sessions, depending on how well your group does at the game. At the beginning, the game starts very similar to basic [Pandemic](https://boardgamegeek.com/boardgame/30549/pandemic), in which your team of disease-fighting specialists races against the clock to travel around the world, treating disease hotspots while researching cures for each of four plagues before they get out of hand.
 
 
 3. **Game 3: Title**
