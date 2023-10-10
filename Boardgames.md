@@ -5,17 +5,6 @@ Welcome to the Board Games Wiki! This page provides brief explanations of popula
 ## Table of Contents
 - [Introduction](#introduction)
 - [Top 10 Board Games](#top-10-board-games)
-- [Board Game Explanations](#board-game-explanations)
-  - [Game 1: Brass: Birmingham]
-  - [Game 2: Title](#game-2-title)
-  - [Game 3: Title](#game-3-title)
-  - [Game 4: Title](#game-4-title)
-  - [Game 5: Title](#game-5-title)
-  - [Game 6: Title](#game-6-title)
-  - [Game 7: Title](#game-7-title)
-  - [Game 8: Title](#game-8-title)
-  - [Game 9: Title](#game-9-title)
-  - [Game 10: Title](#game-10-title)
 
 ## Introduction
 
