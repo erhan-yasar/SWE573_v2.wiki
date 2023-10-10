@@ -8,7 +8,8 @@ Welcome to the Board Games Wiki! This page provides brief explanations of popula
 
 ## Introduction
 
-Board games have been enjoyed by people of all ages for centuries. They are a fantastic way to socialize, challenge your intellect, and have a great time with friends and family. Here, I present a list of the top 10 board games according to BoardGameGeek.
+Board games have been enjoyed by people of all ages for centuries. They are a fantastic way to socialize, challenge your intellect, and have a great time with friends and family. Here, I present a list of the top 10 board games according to BoardGameGeek, along with brief explanations of each game.
+
 
 ## Top 10 Board Games
 
@@ -17,6 +18,8 @@ Board games have been enjoyed by people of all ages for centuries. They are a fa
    - Player Count:2-4 players
    - Playing Time: 60-120 Min
    - BoardGameGeek Page: [Brass: Birmingham](https://boardgamegeek.com/boardgame/224517/brass-birmingham)
+   - Explanation: Brass: Birmingham is an economic strategy game sequel to Martin Wallace' 2007 masterpiece, Brass. Brass: Birmingham tells the story of competing entrepreneurs in Birmingham during the industrial revolution, between the years of 1770-1870.
+
 
 
 
