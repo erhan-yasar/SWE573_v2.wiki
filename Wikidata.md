@@ -2,6 +2,8 @@
 
 This is a summary of Wikidata. I recommend you to watch [this video](https://www.youtube.com/watch?v=m_9_23jXPoE&ab_channel=LlyfrgellGenedlaethol-NationalLibraryofWales) for better understanding.
 
+If you have time, you can watch [this video](https://www.youtube.com/watch?v=YwhDkxDwsbA&t=1700s&ab_channel=Knowledge-BasedSystems%2CTUDresden) to understand the data model of Wikidata.
+
 ## What is Wikidata?
 
 Wikidata is a collaborative knowledge base for structured data, part of the Wikimedia Foundation's projects. It complements Wikipedia by providing structured information.
