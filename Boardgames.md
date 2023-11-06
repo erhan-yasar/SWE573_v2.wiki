@@ -11,7 +11,7 @@ Welcome to the Board Games Wiki! This page provides brief explanations of popula
 Board games have been enjoyed by people of all ages for centuries. They are a fantastic way to socialize, challenge your intellect, and have a great time with friends and family. Here, I present a list of the top 5 board games according to BoardGameGeek, along with brief explanations of each game.
 
 
-## Top 10 Board Games
+## Top 5 Board Games
 
 1. **Game 1: Brass: Birmingham**
    - Description: Build networks, grow industries, and navigate the world of the Industrial Revolution
