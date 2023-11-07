@@ -31,5 +31,3 @@ Wikidata is a collaborative knowledge base for structured data, part of the Wiki
 - Encourages open collaboration and data quality improvement.
 - Facilitates data-driven applications and research.
 - Enables data integration on the web.
-
-Wikidata is a valuable resource for accessing, contributing to, and utilizing structured data. It enhances global knowledge accessibility for users, researchers, and developers.
