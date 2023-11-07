@@ -58,5 +58,5 @@
     - 2.1. Encourage recipe contributors to provide accurate instructions and ingredient quantities.
  
 3. The system can comply with legal requirements, such as copyright and licensing for recipes and nutrient data.
-    -3.1 Ensure recipes and content comply with copyright and licensing regulations.
-    -3.2 The System shall comply with KVKK.
+    - 3.1 Ensure recipes and content comply with copyright and licensing regulations.
+    - 3.2 The System shall comply with KVKK.
