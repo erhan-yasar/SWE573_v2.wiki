@@ -37,6 +37,7 @@ After adding all ingredients he can see the macro/micro nitrutients at the botto
 Then he adds directions of the Spinach Pastry. 
 
 Directions are:
+
 1- For the filling, wash the spinach thoroughly and drain it. Chop the spinach and place it in a large bowl. Add the cheese, and salt, then mix well.
 
 2- In a separate bowl, combine the sunflover oil,milk and soda.
