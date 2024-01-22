@@ -22,7 +22,7 @@ By writing a name or part of a name of the recipe you can get the list of all th
 
 # Add Recipe
 
-By clicking Add Recipe on the top right corner of the page, you can add new recipe. Clicking "Add More" buttons will increase the number of ingredients and steppes.
+By clicking Add Recipe on the top right corner of the page, you can add new recipe. Clicking "Add More" buttons will increase the number of ingredients and steppes. For ingredients, user need to enter exact amount(can be decimal), and choose one of 13 types of IngredientType then enter the ingredient name. 
 
 ![add_recipe](https://github.com/erhan-yasar/SWE573_v2/assets/115476700/7ba53b01-c290-48dd-b9ac-1b0b83997465)
 
