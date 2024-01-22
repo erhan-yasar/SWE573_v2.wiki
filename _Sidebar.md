@@ -4,5 +4,6 @@
 - [🗒️ Elicitation Questions](Elicitation-Questions)
 - [🗒️ Requirements](Requirements)
 - [📱 Scenarios and Mock‐Ups](Scenarios-and-Mock‐Ups)
+- [🗒️ Application Components](Application-Components)
 - [🗒️ Final Deliverables](Final-Deliverables)
 
